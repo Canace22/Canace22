@@ -10,6 +10,8 @@ Here are a few things that describe me:
 The content below is my new blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Claude Agent Memory 的组成与设计](https://canace.site/claude-agent-memory/)
+- [说说 GPT-6.2 的使用感受吧](https://canace.site/gpt-6-2-game-and-coding-notes/)
 - [一个保持 AI 生成 2D 素材一致的技巧](https://canace.site/consistent-2d-game-assets/)
 - [Electron vs Tauri](https://canace.site/electron-vs-tauri/)
 - [如何关掉 Cursor 提交里自动加上的签名](https://canace.site/disable-cursor-commit-attribution/)
@@ -18,8 +20,6 @@ The content below is my new blog
 - [叙事内核与结构](https://canace.site/narrative-kernel-and-structure/)
 - [期待与兑现：张力的高点放在哪](https://canace.site/expectation-payoff-tension-peak/)
 - [如何解决 AI 信任问题：基于 2026 Stack Overflow 开发者调查](https://canace.site/ai-trust-verifiable-infra/)
-- [把项目文档写得人看得懂：AI 时代的维护指南](https://canace.site/docs-in-ai-date/)
-- [Prompt Caching 笔记：原理、命中策略和各家差异](https://canace.site/promt-cache/)
 <!-- BLOG-POST-LIST:END -->
 
 ![canace22 github stats](https://github-readme-stats.vercel.app/api?username=canace22&count_private=true&show_icons=true&theme=vue)
